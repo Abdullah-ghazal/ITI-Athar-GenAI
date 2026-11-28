@@ -1,0 +1,15 @@
+# Personal and development files
+GEMINI.md
+FIRST_TASK_PROMPT.md
+Notes.md
+Task/
+
+# Environment
+.env
+.env.*
+!.env.example
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
